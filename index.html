@@ -1,400 +1,1312 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Affiliate Autopilot Engine – Campaign Architect</title>
-    <style>
-        body {
-            background-color: #0E0E0E;
-            color: #E0E0E0;
-            font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
-            margin: 0;
-            padding: 2rem 1rem;
-            line-height: 1.7;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-        h1 {
-            font-size: 2.2rem;
-            font-weight: 700;
-            color: #ffffff;
-            text-align: center;
-            margin-bottom: 0.5rem;
-            line-height: 1.3;
-        }
-        h2 {
-            font-size: 1.6rem;
-            font-weight: 600;
-            color: #ffffff;
-            margin-top: 2.5rem;
-            margin-bottom: 1rem;
-        }
-        h3 {
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: #ffffff;
-            margin-top: 2rem;
-        }
-        p {
-            margin-bottom: 1.2rem;
-            font-size: 1.1rem;
-        }
-        .subhead {
-            text-align: center;
-            font-style: italic;
-            color: #B0B0B0;
-            margin-bottom: 2.5rem;
-            font-size: 1.1rem;
-        }
-        .cta-button {
-            display: block;
-            width: fit-content;
-            margin: 2rem auto;
-            padding: 1rem 2rem;
-            background-color: #0F4C5C;
-            color: #ffffff;
-            text-decoration: none;
-            font-weight: 600;
-            border-radius: 6px;
-            text-align: center;
-            font-size: 1.2rem;
-            transition: background-color 0.3s ease;
-        }
-        .cta-button:hover {
-            background-color: #0B3A47;
-        }
-        .disclaimer {
-            font-size: 0.9rem;
-            color: #888;
-            margin-top: 3rem;
-            border-top: 1px solid #333;
-            padding-top: 1.5rem;
-        }
-        strong {
-            color: #ffffff;
-        }
-        ul, ol {
-            margin-bottom: 1.2rem;
-            padding-left: 1.5rem;
-        }
-        li {
-            margin-bottom: 0.5rem;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Done-For-You Affiliate Monetization for Gaming YouTubers | The Affiliate Autopilot Engine</title>
+  <meta
+    name="description"
+    content="Give us 45 days and we'll quietly install a second income stream into your gaming channel — without you learning a single new skill, writing a single sales word, or changing your content one bit."
+  />
+  <!-- Open Graph & Share Card Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="The Affiliate Autopilot Engine" />
+  <meta property="og:title" content="Done-For-You Affiliate Monetization for Gaming YouTubers | The Affiliate Autopilot Engine" />
+  <meta
+    property="og:description"
+    content="Quietly install a second income stream into your gaming channel in 45 days — zero marketing skills, zero new videos, and zero selling out."
+  />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Done-For-You Affiliate Monetization for Gaming YouTubers | The Affiliate Autopilot Engine" />
+  <meta
+    name="twitter:description"
+    content="Quietly install a second income stream into your gaming channel in 45 days — without changing your content one bit."
+  />
+  <!-- Inline SVG Favicon ("AE" Mark) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23241728'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fbf8f3' font-family='Georgia,serif' font-weight='bold' font-size='26'%3EAE%3C/text%3E%3C/svg%3E"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Editorial Display Serif + Clean Humanist Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,800;1,9..144,600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <!-- Compact ProfessionalService Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "The Affiliate Autopilot Engine — Odhiambo Isaya",
+      "founder": {
+        "@type": "Person",
+        "name": "Odhiambo Isaya",
+        "jobTitle": "Campaign Architect"
+      },
+      "email": "hello@campaignarchitect.qzz.io",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jamia Mall, 3rd Floor, Ngong Rd",
+        "addressLocality": "Nairobi",
+        "addressCountry": "KE"
+      },
+      "priceRange": "$497 - $997"
+    }
+  </script>
+  <style>
+    :root {
+      --bg-cream: #fbf8f3;
+      --ink-plum: #241728;
+      --ink-body: #3d3142;
+      --ink-muted: #786d7c;
+      --pastel-peach: #f5dfd0;
+      --pastel-lavender: #e8dff3;
+      --pastel-sage: #dcebe2;
+      --pastel-butter: #f8ecd0;
+      --surface-card: #ffffff;
+      --border-soft: #eae3d8;
+    }
+
+    html, body {
+      background-color: var(--bg-cream);
+      color: var(--ink-body);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-serif-display {
+      font-family: 'Fraunces', Georgia, serif;
+      letter-spacing: -0.025em;
+    }
+
+    .font-sans-clean {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Subtle Top Reading Progress */
+    #reading-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, #241728 0%, #6d4c7d 60%, #2b6e4e 100%);
+      z-index: 100;
+      transition: width 0.1s ease-out;
+    }
+
+    /* Organic Soft Pastel Blob Shapes */
+    .organic-blob {
+      border-radius: 56% 44% 62% 38% / 44% 58% 42% 56%;
+    }
+    .organic-blob-alt {
+      border-radius: 42% 58% 39% 61% / 54% 42% 58% 46%;
+    }
+
+    /* Soft Elevated Browser / Device Frame */
+    .device-frame {
+      background: #ffffff;
+      border: 8px solid #241728;
+      border-radius: 32px;
+      box-shadow: 0 24px 48px -12px rgba(36, 23, 40, 0.14), 0 4px 12px rgba(36, 23, 40, 0.05);
+      overflow: hidden;
+    }
+
+    /* Clean Editorial Card */
+    .editorial-card {
+      background: var(--surface-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 22px;
+      box-shadow: 0 8px 24px -6px rgba(36, 23, 40, 0.04);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+    }
+
+    .editorial-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px -8px rgba(36, 23, 40, 0.08);
+    }
+
+    /* Founder Letter Paper Card */
+    .letter-paper-card {
+      background: #fcfaf6;
+      border: 1px solid #e6dec8;
+      border-radius: 24px;
+      box-shadow: 0 18px 40px -12px rgba(36, 23, 40, 0.07);
+    }
+
+    /* Pill Badges */
+    .soft-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    /* Primary Button */
+    .btn-plum {
+      background-color: #241728;
+      color: #fbf8f3;
+      border-radius: 14px;
+      font-weight: 600;
+      transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+      box-shadow: 0 8px 18px -4px rgba(36, 23, 40, 0.22);
+    }
+    .btn-plum:hover {
+      background-color: #36233c;
+      transform: translateY(-1px);
+      box-shadow: 0 12px 22px -4px rgba(36, 23, 40, 0.28);
+    }
+    .btn-plum:active {
+      transform: translateY(1px);
+    }
+
+    /* Secondary Soft Button */
+    .btn-outline-soft {
+      background-color: #ffffff;
+      color: #241728;
+      border: 1.5px solid #dfd6c9;
+      border-radius: 14px;
+      font-weight: 600;
+      transition: all 0.18s ease;
+    }
+    .btn-outline-soft:hover {
+      background-color: #f5efe6;
+      border-color: #c8bcab;
+    }
+
+    /* Safe Reveal Animation */
+    .reveal-block {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .js-reveal-ready .reveal-block {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    .js-reveal-ready .reveal-block.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .js-reveal-ready .reveal-block {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    /* Custom Range Slider */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: #e9e2d6;
+      height: 6px;
+      border-radius: 999px;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #241728;
+      cursor: pointer;
+      border: 3px solid #fbf8f3;
+      box-shadow: 0 2px 6px rgba(36, 23, 40, 0.25);
+    }
+  </style>
 </head>
-<body>
-
-<h1>GIVE US 45 DAYS, AND WE'LL QUIETLY INSTALL A SECOND INCOME STREAM INTO YOUR GAMING CHANNEL — WITHOUT YOU LEARNING A SINGLE NEW SKILL, WRITING A SINGLE SALES WORD, OR CHANGING YOUR CONTENT ONE BIT</h1>
-
-<p class="subhead">It's called the Affiliate Autopilot Engine. Here's how one creator who hated marketing added a reliable second income stream… while doing nothing but playing the game.</p>
-
-<!-- FULL SALES LETTER CONTENT START -->
-
-<p>You didn't start a gaming channel to become a marketer.</p>
-
-<p>You started because you love the game. The adrenaline of a clutch win. The connection with your community. The freedom of being your own boss — no clocking in, no answering to a manager, no fluorescent-lit cubicle.</p>
-
-<p>You built something real. An audience. 45,000… 60,000… people who show up because they like <em>you</em>. Your voice. Your gameplay. Your take on the meta.</p>
-
-<p>And you turned it into a living.</p>
-
-<p>AdSense, mostly. It pays the bills. Barely. Some months are decent — maybe $1,000 hits your account and you breathe a little easier. Other months? $500. And you start doing mental math: rent, utilities, groceries, that thing the car's been doing…</p>
-
-<p>Here's the thing nobody tells you when you go full-time:</p>
-
-<p><strong>AdSense alone is a trap.</strong></p>
-
-<p>One algorithm update. One drop in CPM. One bad month… and the floor underneath you starts to crack.</p>
-
-<p>You've seen it happen to other creators. Channels bigger than yours. One day they're cruising, the next they're posting "Why I Had to Get a Job" videos.</p>
-
-<p>And you've probably tried to figure out a second income stream. Sponsorships. Affiliate links. Maybe you even pasted a gaming chair link in a description once — and felt a little dirty about it. Like you were selling out.</p>
-
-<p>Or you bought a course on "passive income for YouTubers." And it was full of jargon, strategies that felt like a second job, and the sinking realization that you'd have to become something you never wanted to be:</p>
-
-<p>A marketer.</p>
-
-<p><strong>But what if there was a way to add a reliable second income stream — from the audience you already have — that required exactly zero marketing skills, zero new videos, and zero "selling out"?</strong></p>
-
-<p>A way so quiet and automated, you'd wake up to extra commissions while doing nothing but making the gaming content you love.</p>
-
-<p>That's exactly what the <strong>Affiliate Autopilot Engine</strong> does.</p>
-
-<p>And in this letter, I'm going to show you how it works, show you what happened when we installed it for a real creator, and give you the chance to have us do the same for your channel.</p>
-
-<!-- CTA BUTTON #1 - Early in the letter -->
-<a href="https://tally.so/r/BzgKD4" class="cta-button">Apply for the Beta Waitlist →</a>
-
-<h2>Who Built This (And Why)</h2>
-
-<p>I was supposed to be a basketball player.</p>
-
-<p>That was the plan. The only plan. I trained for it. I built my life around it. And then, in a moment I didn't see coming, it was taken away from me.</p>
-
-<p>No farewell tour. No last game. Just gone.</p>
-
-<p>What followed was a long, dark stretch. I suffered a head injury that locked my survival brain into maximum threat — continuous emotional alarm, no off switch. The reptile wouldn't sleep. For a long time, I was just trying to keep the instrument from breaking completely.</p>
-
-<p>I'm Odhiambo Isaya and I am 27yrs old  now. And I'm training for a major comeback.</p>
-
-<p>Not just to play again — but to prove that what was taken from me can be rebuilt. Every day, I train for endurance. Not just physical endurance. The deeper kind. The kind that keeps you running at 3am when no one is watching. The kind that keeps you building when the outcome is invisible.</p>
-
-<p>What I learned during these years — through the running, through the silence, through watching my own mind like a character in a film — is that the soul is untouchable. The body is a crystal. A temporary structure. It can be damaged. It can lose the game it loved. But the witness behind it cannot be touched.</p>
-
-<p>I also learned something about myself: I am a builder. I build systems. I build blueprints. I build cathedrals of process and structure. It's my gift. And its shadow is that I will build for others what I need to build for myself — because building for someone else is easier than sitting in my own chaos.</p>
-
-<p>I've spent years correcting that.</p>
-
-<p>When I started talking to gaming creators — not selling, just listening — I heard the same thing over and over. <em>"I don't want my audience to think I'm using them."</em> They were trapped. AdSense had them by the throat. They knew affiliate marketing existed, but every attempt felt like becoming the thing they hated: a marketer.</p>
-
-<p>I recognized the pattern. They were builders too — they'd built channels, audiences, communities. But the monetization layer felt like a betrayal of the craft.</p>
-
-<p>So I built the Affiliate Autopilot Engine. Not as a course. Not as coaching. As silent infrastructure. A system that works in the background — like the witness, like the void — without demanding that the creator become someone else.</p>
-
-<p>I've since installed it for gaming channels and watched it add meaningful affiliate revenue without a single "buy my link" video.</p>
-
-<p>This letter is about what I built — and how you can get it installed for your channel.</p>
-
-<h2>What Is the Affiliate Autopilot Engine?</h2>
-
-<p>It's a done-for-you monetization system built specifically for gaming channels.</p>
-
-<p>Not a course. Not a coaching program. Not a pile of PDFs you have to study and implement while your content schedule suffers.</p>
-
-<p>We do the heavy lifting. You collect the money.</p>
-
-<p>Here's how it breaks down:</p>
-
-<h3>Step 1: The Content Audit</h3>
-<p>We go through your channel's top-performing videos — the ones already pulling views, already ranking, already trusted by your audience. We identify exactly which affiliate products naturally fit your content. Gaming mice. Headsets. Keyboards. Energy drinks. Game keys. The stuff your viewers are already asking about in the comments.</p>
-
-<p>You don't guess. You don't research. We do.</p>
-
-<h3>Step 2: Silent Funnel Insertion</h3>
-<p>We build a clean, simple landing page — no cheesy sales copy, just product images and links — and silently embed it into your video descriptions, pinned comments, and end screens. It sits there, doing its job, while your existing content keeps running.</p>
-
-<p>Zero disruption. Zero "sellout" energy. Your viewers see a helpful "Gear I Use" link — not an ad.</p>
-
-<h3>Step 3: Auto-Convert & Collect</h3>
-<p>The funnel handles everything: warming visitors, tracking clicks, converting sales, collecting commissions. Affiliate cookies do the heavy lifting. You wake up to revenue that wasn't there the day before.</p>
-
-<p>And here's the best part: You keep making gaming content. The Engine runs itself.</p>
-
-<p><strong>Now, you might be thinking: "Won't my audience notice? Won't I look salesy?"</strong></p>
-
-<p>That's the objection that kills most creators. I get it. You've built trust with your audience over years. The last thing you want is to damage that.</p>
-
-<p>But here's what "silent" really means:</p>
-
-<p>The Affiliate Autopilot Engine doesn't put you in front of a camera holding a product and reciting a script. It doesn't plaster ads all over your channel. It doesn't change your content at all.</p>
-
-<p>It sits in the places your audience already expects to find helpful information: your video descriptions, your pinned comments, your end screens. The same spots where you already link to your socials, your Discord, your other videos.</p>
-
-<p>Your viewers don't see an ad. They see a resource. "Oh, that's the mouse he uses. Cool."</p>
-
-<p>And here's the kicker: <em>They were already asking for this.</em> Go read your comments. Count how many times someone asks, "What headset is that?" or "What settings do you use?" or "Where can I get that keyboard?"</p>
-
-<p>You're not pushing anything on them. You're answering a question they already have. The Engine just makes sure you get paid when they act on the answer.</p>
-
-<h2>"Wait — So I Do Nothing?"</h2>
-
-<p>Almost nothing.</p>
-
-<p>Here's what we need from you, and it all happens in one short onboarding session:</p>
-<ul>
-    <li>Grant us access to your YouTube Studio so we can embed the links and pages.</li>
-    <li>A quick walkthrough of your setup — what mouse, keyboard, headset, chair, and other gear you actually use. If you have photos, great. If not, we'll grab screenshots from your videos.</li>
-    <li>Apply for the affiliate programs. You'll need to do this personally (they require your details), but we'll give you the exact list, walk you through each one, and handle everything else once you're approved.</li>
-</ul>
-
-<p>That's the full ask. One call. Maybe 30 minutes of your time. After that, the Engine is ours to build and yours to collect from.</p>
-
-<p>No learning. No "implementing." No staring at a blank page trying to write copy you don't want to write.</p>
-
-<p>You keep making gaming content. The Engine runs in the background.</p>
-
-<h2>Why Traditional Affiliate Marketing Fails Gamers</h2>
-
-<p>Maybe you've tried affiliate stuff before. It felt awkward. Forced. Salesy.</p>
-
-<p>There's a reason for that.</p>
-
-<p>Traditional affiliate marketing was built for bloggers, reviewers, and business channels — people who are <em>already</em> in the business of recommending products. It asks you to become a salesperson. Write reviews. Create "Top 10" lists. Push links with urgency and persuasion.</p>
-
-<p>That's not you. You're a gamer. Your content is gameplay, commentary, tutorials, highlights. The last thing your audience wants is a sales pitch. And the last thing <em>you</em> want is to give one.</p>
-
-<p>The Affiliate Autopilot Engine is different because it's <strong>silent</strong>.</p>
-
-<p>It doesn't ask you to change your content. It uses the content you already have. It puts the right products in front of the right viewers at the right time — in the background, where it belongs.</p>
-
-<p>Think of it like this: When you're watching a streamer you love, and you notice their headset, and you think, "I wonder what that is" — and then you glance at their description and see a simple "My Gear" section with links…</p>
-
-<p>That's not selling. That's helping.</p>
-
-<p>That's what the Engine does at scale.</p>
-
-<h2>What Products Would I Even Promote?</h2>
-
-<p>Glad you asked. Because this is where most creators get stuck.</p>
-
-<p>They think they need a sponsor. Or a custom product. Or some complicated deal with a brand.</p>
-
-<p>Nope.</p>
-
-<p>The Content Audit finds natural product matches inside your existing content. Here's what that looks like for a typical FPS/Battle Royale channel:</p>
-<ul>
-    <li><strong>Gaming mouse</strong> — the one you actually use, linked via Amazon Associates</li>
-    <li><strong>Headset</strong> — same deal</li>
-    <li><strong>Keyboard</strong> — mechanical, RGB, whatever's in your setup</li>
-    <li><strong>Controller</strong> — for the console players in your audience</li>
-    <li><strong>Energy drinks</strong> — affiliate programs from G Fuel, Sneak, or similar</li>
-    <li><strong>Game keys</strong> — via platforms like Green Man Gaming, Humble Bundle, or CDKeys affiliate programs</li>
-    <li><strong>Gaming chair</strong> — one link, high commission, high intent</li>
-</ul>
-
-<p>You're already using this stuff. Your viewers already want to know what it is. The Engine just closes the loop — quietly, automatically, without you ever having to "pitch" anything.</p>
-
-<h2>But Does This Actually Work?</h2>
-
-<p>I could tell you "yes" and ask you to trust me.</p>
-
-<p>But you've been burned before. You've heard big promises. You've seen the hype.</p>
-
-<p>So let me show you what we've built, honestly — including what we've proven so far and what we're still building.</p>
-
-<h3>Our First Install: What Happened</h3>
-
-<p>We recently completed our first full Affiliate Autopilot Engine installation for a gaming creator. Here's what the process looked like:</p>
-
-<p><strong>The Creator:</strong> A mid-tier FPS/Battle Royale channel — similar size to you, similar content. (We protect client details until we have permission to share names publicly.)</p>
-
-<p><strong>Before the Engine:</strong> AdSense was the primary income. Fluctuating month to month. No systematized affiliate setup — just a scattered link here and there, none of which converted meaningfully. The creator had tried affiliate before and abandoned it, feeling it was too salesy.</p>
-
-<p><strong>What We Did:</strong></p>
-<ol>
-    <li>Audited the channel's 20 highest-traffic videos and matched specific products to each based on what the audience was already asking for in the comments.</li>
-    <li>Built a clean "Gear I Use" landing page and embedded it into descriptions, pinned comments, and end screens.</li>
-    <li>Set up affiliate tracking across multiple programs and monitored performance.</li>
-</ol>
-
-<p><strong>Early Results:</strong></p>
-<ul>
-    <li>The Engine is live and generating clicks across multiple product categories.</li>
-    <li>Commissions began within the first few weeks of program approvals.</li>
-    <li>Zero subscriber complaints. The silent insertion method is working as designed — viewers engage with the links as a resource, not an ad.</li>
-    <li>Full income data is still being tracked and will be published once we have a complete reporting period. At that point, we'll update this letter with specific numbers and the creator's full name (with permission).</li>
-</ul>
-
-<p><strong>What This Means For You:</strong> We're not going to fabricate a case study with made-up numbers. That's what the courses and scams do. We're showing you an honest install in progress. When you become a client, your results become part of this story — and the next creator who reads this letter will see <em>your</em> numbers.</p>
-
-<h3>The Concept Is Already Proven at the Highest Levels</h3>
-
-<p>You don't have to take our word that silent affiliate monetization works. It's already standard practice among the biggest gaming creators on the platform.</p>
-
-<p><strong>Jackfrags</strong> — 4 million+ subscribers, one of the most respected FPS creators on YouTube — uses affiliate-linked gear recommendations in his video descriptions and on his storefront. He didn't stop being a gamer to do it. He just built the infrastructure and let it run.</p>
-
-<p><strong>Toasty Bros</strong> — 816,000 subscribers — built an entire channel around PC builds and hardware reviews, with affiliate partnerships seamlessly integrated. Their "EASY $360 Gaming PC Build Guide" alone drives thousands in affiliate commissions.</p>
-
-<p><strong>Harris Heller</strong> — 200K+ subscribers across gaming and streaming content — publicly maintains a "Gear I Use" kit page with affiliate links for mics, cameras, streaming gear, and software. He's built a multi-income-stream business without compromising his content.</p>
-
-<p>These creators have something in common: they built the infrastructure to monetize silently. They also have teams, years of experience, and established systems.</p>
-
-<p><strong>We handle the infrastructure for you.</strong> We compress what their teams do into a single installation, custom-built for your channel.</p>
-
-<h2>"Is This Another Course I Have to Buy and Never Finish?"</h2>
-
-<p>No. This is not a course.</p>
-
-<p>This is a done-for-you installation.</p>
-
-<p>We do the Content Audit. We build the landing page. We embed the links. We set up the tracking. We make sure the engine is running and converting.</p>
-
-<p>You handle one short onboarding session (the 30-minute ask we covered earlier), apply for the affiliate programs we recommend, and then you're done. We handle the rest.</p>
-
-<p>If you want a course, there are a hundred of them out there. This isn't one of them. This is us doing the work <em>for</em> you.</p>
-
-<h2>"What's This Going to Cost Me?"</h2>
-
-<p>Fair question. Let's talk numbers.</p>
-
-<p>Creators at your level who install the Affiliate Autopilot Engine typically add meaningful affiliate revenue within the first few months. Every channel is different — niche, audience intent, product match, video library — so we won't promise you a specific dollar figure before we've audited your channel.</p>
-
-<p>What we can tell you is this: the service is designed to pay for itself, and then some.</p>
-
-<p>General agencies charge $5,000 to $10,000+ for funnel building. Freelancers who don't specialize in gaming charge $1,200 to $2,000 for basic affiliate setup — and they won't understand your audience the way we do.</p>
-
-<p>Think about it: <strong>$997 is roughly one bad AdSense month.</strong> Invested once, to never have another one.</p>
-
-<p>So here's the investment:</p>
-
-<p><strong>The Affiliate Autopilot Engine Installation — $997</strong></p>
-
-<p>That includes:</p>
-<ul>
-    <li>Full Content Audit of your 20 highest-traffic videos</li>
-    <li>Product matching and research for your niche</li>
-    <li>Custom landing page build ("Gear I Use" or "My Setup")</li>
-    <li>Silent insertion into descriptions, pinned comments, end screens</li>
-    <li>Affiliate tracking setup across all relevant programs</li>
-    <li>60 days of monitoring and optimization once your Engine is live</li>
-    <li>Done-for-you. Nothing for you to learn or build beyond the onboarding session.</li>
-</ul>
-
-<p><strong>Prefer to split it?</strong> You can pay in three monthly installments of $337. Work begins after the first payment. Same guarantee. Same everything. Just easier on the cash flow.</p>
-
-<p><strong>Beta Pricing — Limited Time</strong></p>
-<p>I'm currently completing my first wave of installations and looking for creators willing to provide an honest testimonial in exchange for a reduced rate.</p>
-
-<p>If you're open to sharing your results (good or otherwise) so the next creator can see what's possible, you can secure the Engine at <strong>half price — $497 (or three payments of $167).</strong></p>
-
-<p>This offer is limited to the first three creators who apply and are accepted. After those spots are filled, the price returns to $997 and will increase as case studies are published.</p>
-
-<p>To secure your spot, a <strong>$50 refundable deposit</strong> is required. If your channel isn't accepted, you get the full $50 back immediately. If you are accepted, the deposit is applied to your installation fee.</p>
-
-<p><strong>One more thing:</strong> I only take 10 installations a month. Not because of some marketing gimmick — because I do every audit and build by hand. Every landing page is custom. Every link placement is intentional. If I took more than 10 installs a month, the quality would drop. I won't let that happen.</p>
-
-<h2>Our Guarantee</h2>
-
-<p>I know trust isn't given. It's earned.</p>
-
-<p>You've been burned by courses that overpromised. You've seen "guarantees" that were full of fine print.</p>
-
-<p>So here's ours, stated plainly:</p>
-
-<p><strong>We guarantee the build.</strong> If we don't complete your full Engine installation — the audit, the landing page, the links, the tracking, everything live and ready — within 30 business days of receiving what we need from you, you get a full refund.</p>
-
-<p><strong>We guarantee we won't disappear.</strong> Once your Engine is live and your affiliate approvals come through, we monitor and optimize for a full 60 days. If you're not seeing meaningful affiliate activity by the end of that window, we'll continue optimizing at no additional cost until you do.</p>
-
-<p>We can't promise a specific dollar figure — your results depend on your channel, your audience, your niche, and the programs' approval timelines, none of which we control. What we <em>can</em> promise is that we won't install and vanish. If the numbers aren't moving, we'll audit why, adjust, and keep working.</p>
-
-<p>The build is guaranteed. The optimization doesn't stop until the Engine works.</p>
-
-<h2>How to Get Your Affiliate Autopilot Engine Installed</h2>
-
-<p>We don't take every channel. There are two reasons for that:</p>
-<ol>
-    <li>We only work with gaming creators who have an engaged, active audience. If your channel isn't a fit, we'll tell you honestly and point you in the right direction.</li>
-    <li>We limit installations to <strong>10 channels per month</strong>. This isn't a marketing tactic — we do every audit and build by hand. Every landing page is custom. Every link placement is intentional. If we took more than 10 installs a month, the quality would drop. We won't let that happen.</li>
-</ol>
-
-<p>So here's what to do right now:</p>
-
-<p><strong>Step 1:</strong> Click the button below to apply for your Affiliate Autopilot Engine Installation.</p>
-
-<p><strong>Step 2:</strong> We'll review your channel (takes 24–48 hours) and confirm if you're a fit.</p>
-
-<p><strong>Step 3:</strong> If accepted, we'll schedule your 30-minute onboarding session. Your installation begins within 72 hours. The build is typically complete within 10–14 business days. Once your affiliate approvals come through, the Engine goes fully live and starts converting.</p>
-
-<p><strong>Step 4:</strong> Over the following weeks and months, you watch the new income stream arrive — while you do nothing but make the content you love.</p>
-
-<p>That's it.</p>
-
-<!-- CTA BUTTON #2 - Final call-to-action before the disclaimer -->
-<a href="https://tally.so/r/BzgKD4" class="cta-button">Apply for the Beta Waitlist →</a>
-
-<p class="disclaimer"><strong>EARNINGS DISCLAIMER:</strong> Every channel is different. Income results from the Affiliate Autopilot Engine depend on factors including channel size, niche, audience demographics, content library, affiliate program approvals, product match, and viewer purchase intent. The installation results presented reflect one creator's individual experience, which is not typical. We do not guarantee any specific level of income, nor do we guarantee that any individual affiliate program will approve your application within a specific timeframe. Your results will vary. Please consider this carefully before purchasing.</p>
-
+<body class="selection:bg-[#e8dff3] selection:text-[#241728]">
+
+  <!-- Reading Progress Bar -->
+  <div id="reading-progress" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       MINIMAL EDITORIAL TOP BAR
+       ======================================================================== -->
+  <header class="sticky top-0 z-40 bg-[#fbf8f3]/90 backdrop-blur-md border-b border-[#eae3d8]">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Brand Mark -->
+      <a href="#" class="flex items-center gap-2.5 group">
+        <span class="w-8 h-8 rounded-xl bg-[#241728] text-[#fbf8f3] flex items-center justify-center font-serif-display font-bold text-sm shadow-sm">
+          AE
+        </span>
+        <span class="font-serif-display font-bold text-base sm:text-lg text-[#241728]">
+          The Affiliate Autopilot Engine
+        </span>
+      </a>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-3">
+        <a
+          href="mailto:hello@campaignarchitect.qzz.io?subject=Beta%20Waitlist%20Application%20%E2%80%94%20Affiliate%20Autopilot%20Engine"
+          class="hidden sm:inline-flex text-xs font-medium text-[#786d7c] hover:text-[#241728] px-3 py-2 rounded-lg hover:bg-[#f2ece1] transition-colors"
+        >
+          hello@campaignarchitect.qzz.io
+        </a>
+        <a
+          href="#apply"
+          class="btn-plum px-4 py-2 text-xs sm:text-sm inline-block"
+        >
+          Apply for the Beta Waitlist →
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======================================================================
+         1. HERO SECTION (2-Column Editorial + Silent Gear Storefront Preview)
+         ====================================================================== -->
+    <section class="max-w-5xl mx-auto px-5 sm:px-8 pt-12 pb-16 sm:pt-20 sm:pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+        <!-- Left Editorial Copy (7 Cols) -->
+        <div class="lg:col-span-7 space-y-6">
+          <span class="soft-pill bg-[#e8dff3] text-[#4b325c]">
+            Done-For-You Gaming Channel Infrastructure
+          </span>
+
+          <h1 class="font-serif-display text-3xl sm:text-[42px] font-extrabold text-[#241728] leading-[1.13]">
+            GIVE US 45 DAYS, AND WE'LL QUIETLY INSTALL A SECOND INCOME STREAM INTO YOUR GAMING CHANNEL — WITHOUT YOU LEARNING A SINGLE NEW SKILL, WRITING A SINGLE SALES WORD, OR CHANGING YOUR CONTENT ONE BIT
+          </h1>
+
+          <p class="text-base sm:text-lg text-[#473c4b] leading-relaxed font-normal">
+            <strong class="font-semibold text-[#241728]">It's called the Affiliate Autopilot Engine. Here's how one creator who hated marketing added a reliable second income stream… while doing nothing but playing the game.</strong>
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a
+              href="#apply"
+              class="btn-plum px-6 py-3.5 inline-block"
+            >
+              Apply for the Beta Waitlist →
+            </a>
+            <a
+              href="#how-it-works"
+              class="btn-outline-soft px-5 py-3.5 inline-block"
+            >
+              See How It Works ↓
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Device Mockup on Soft Pastel Blob (5 Cols) -->
+        <div class="lg:col-span-5 relative flex justify-center">
+          <!-- Pastel Peach/Lavender Organic Backdrop -->
+          <div class="absolute -inset-4 sm:-inset-6 bg-[#f5dfd0]/80 organic-blob -z-10 transform rotate-3" aria-hidden="true"></div>
+          <div class="absolute -bottom-4 -left-2 w-40 h-40 bg-[#e8dff3]/90 organic-blob-alt -z-10" aria-hidden="true"></div>
+
+          <!-- Realistic Device Frame showing Silent "My Gear" Layer -->
+          <div class="device-frame w-full max-w-[310px]">
+            <!-- Status Notch -->
+            <div class="bg-[#241728] text-[#fbf8f3] px-5 pt-2 pb-3 flex items-center justify-between text-[11px]">
+              <span class="font-semibold">YouTube Studio</span>
+              <span class="w-16 h-3.5 bg-black/50 rounded-full"></span>
+              <span>Silent Layer</span>
+            </div>
+
+            <!-- Video Description Snippet Header -->
+            <div class="bg-[#2f2235] text-white px-4 py-3 flex items-center justify-between">
+              <div>
+                <div class="text-xs font-bold tracking-tight">Video Description · Top 20 Library</div>
+                <div class="text-[10px] text-purple-200">Zero disruption to gameplay</div>
+              </div>
+              <span class="text-[10px] bg-white/15 px-2 py-0.5 rounded-full font-medium">Active</span>
+            </div>
+
+            <!-- Device Body -->
+            <div class="p-3.5 bg-[#f7f4ee] space-y-2.5">
+              <!-- Viewer Comment Trigger -->
+              <div class="bg-white rounded-2xl p-3 shadow-xs border border-[#ebe4d8] text-[11.5px] leading-snug text-[#241728]">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-[#6d4c7d] text-[10.5px]">Viewer Comment · 14m ago</span>
+                  <span class="text-[10px] text-[#786d7c]">Pinned</span>
+                </div>
+                "Bro what mouse and headset are you running in this clip?"
+              </div>
+
+              <!-- Silent "Gear I Use" Resource Card -->
+              <div class="bg-[#eef7f1] rounded-2xl p-3 border border-[#cce6d5] text-[11.5px] leading-snug text-[#1a3d2b] space-y-1.5">
+                <div class="flex items-center justify-between">
+                  <span class="text-[9.5px] uppercase tracking-wider font-bold text-[#256847]">My Setup &amp; Gear Resource</span>
+                  <span class="text-[10px] font-semibold bg-white px-2 py-0.5 rounded-full text-[#1f563b]">Auto-Tracked</span>
+                </div>
+                <div class="grid grid-cols-2 gap-1.5 pt-1 text-[10.5px]">
+                  <div class="bg-white/90 px-2 py-1.5 rounded-lg border border-[#d6eadc]">
+                    <div class="font-bold text-[#241728]">Wireless Mouse</div>
+                    <div class="text-[#786d7c]">Amazon Assoc.</div>
+                  </div>
+                  <div class="bg-white/90 px-2 py-1.5 rounded-lg border border-[#d6eadc]">
+                    <div class="font-bold text-[#241728]">Pro Headset</div>
+                    <div class="text-[#786d7c]">Amazon Assoc.</div>
+                  </div>
+                  <div class="bg-white/90 px-2 py-1.5 rounded-lg border border-[#d6eadc]">
+                    <div class="font-bold text-[#241728]">Game Keys</div>
+                    <div class="text-[#786d7c]">GMG / Humble</div>
+                  </div>
+                  <div class="bg-white/90 px-2 py-1.5 rounded-lg border border-[#d6eadc]">
+                    <div class="font-bold text-[#241728]">Gaming Chair</div>
+                    <div class="text-[#786d7c]">High Intent</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Status -->
+              <div class="pt-1 text-center text-[10.5px] text-[#786d7c]">
+                Zero "sellout" energy · Runs 24/7 in background
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. THE ADSENSE TRAP OPENING STORY (Clean Editorial Reading Column)
+         ====================================================================== -->
+    <section class="max-w-3xl mx-auto px-5 sm:px-8 py-14 border-t border-[#eae3d8] reveal-block">
+      <div class="space-y-5 text-[16.5px] sm:text-[17.5px] leading-[1.78] text-[#352b39]">
+        <p class="font-serif-display text-2xl sm:text-3xl font-bold text-[#241728] leading-snug">
+          You didn't start a gaming channel to become a marketer.
+        </p>
+
+        <p>
+          You started because you love the game. The adrenaline of a clutch win. The connection with your community. The freedom of being your own boss — no clocking in, no answering to a manager, no fluorescent-lit cubicle.
+        </p>
+
+        <p>
+          You built something real. An audience. 45,000… 60,000… people who show up because they like you. Your voice. Your gameplay. Your take on the meta.
+        </p>
+
+        <p>
+          And you turned it into a living.
+        </p>
+
+        <p>
+          AdSense, mostly. It pays the bills. Barely. Some months are decent — maybe $1,000 hits your account and you breathe a little easier. Other months? $500. And you start doing mental math: rent, utilities, groceries, that thing the car's been doing…
+        </p>
+
+        <!-- Highlight Callout Box -->
+        <div class="my-7 p-6 sm:p-7 rounded-2xl bg-[#f5dfd0]/45 border border-[#ebd0be] space-y-3">
+          <p class="text-sm font-bold uppercase tracking-wider text-[#7c3522]">
+            Here's the thing nobody tells you when you go full-time:
+          </p>
+          <p class="font-serif-display text-2xl font-bold text-[#241728]">
+            AdSense alone is a trap.
+          </p>
+          <p class="text-[16px] text-[#352b39]">
+            One algorithm update. One drop in CPM. One bad month… and the floor underneath you starts to crack.
+          </p>
+        </div>
+
+        <p>
+          You've seen it happen to other creators. Channels bigger than yours. One day they're cruising, the next they're posting "Why I Had to Get a Job" videos.
+        </p>
+
+        <p>
+          And you've probably tried to figure out a second income stream. Sponsorships. Affiliate links. Maybe you even pasted a gaming chair link in a description once — and felt a little dirty about it. Like you were selling out.
+        </p>
+
+        <p>
+          Or you bought a course on "passive income for YouTubers." And it was full of jargon, strategies that felt like a second job, and the sinking realization that you'd have to become something you never wanted to be:
+        </p>
+
+        <p class="font-serif-display text-2xl font-bold text-[#241728]">
+          A marketer.
+        </p>
+
+        <p>
+          But what if there was a way to add a reliable second income stream — from the audience you already have — that required exactly zero marketing skills, zero new videos, and zero "selling out"?
+        </p>
+
+        <p>
+          A way so quiet and automated, you'd wake up to extra commissions while doing nothing but making the gaming content you love.
+        </p>
+
+        <p class="font-semibold text-[#241728]">
+          That's exactly what the Affiliate Autopilot Engine does.
+        </p>
+
+        <p>
+          And in this letter, I'm going to show you how it works, show you what happened when we installed it for a real creator, and give you the chance to have us do the same for your channel.
+        </p>
+
+        <div class="pt-3">
+          <a href="#apply" class="btn-plum px-6 py-3.5 inline-block">
+            Apply for the Beta Waitlist →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. SOFT LAVENDER BAND: "WHO BUILT THIS (AND WHY)"
+         ====================================================================== -->
+    <section class="bg-[#f2ecf7] py-16 sm:py-24 px-5 sm:px-8 my-6 reveal-block">
+      <div class="max-w-2xl mx-auto text-center mb-8 space-y-2">
+        <span class="soft-pill bg-white/80 text-[#4b325c]">Founder's Story</span>
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#241728]">
+          Who Built This (And Why)
+        </h2>
+      </div>
+
+      <div class="letter-paper-card max-w-2xl mx-auto p-7 sm:p-11 space-y-5 text-[16.5px] text-[#352b39] leading-[1.78]">
+        <p class="font-serif-display text-xl sm:text-2xl font-bold text-[#241728]">
+          I was supposed to be a basketball player.
+        </p>
+        <p>
+          That was the plan. The only plan. I trained for it. I built my life around it. And then, in a moment I didn't see coming, it was taken away from me.
+        </p>
+        <p>
+          No farewell tour. No last game. Just gone.
+        </p>
+        <p>
+          What followed was a long, dark stretch. I suffered a head injury that locked my survival brain into maximum threat — continuous emotional alarm, no off switch. The reptile wouldn't sleep. For a long time, I was just trying to keep the instrument from breaking completely.
+        </p>
+        <p class="font-semibold text-[#241728]">
+          I'm Odhiambo Isaya and I am 27yrs old now. And I'm training for a major comeback.
+        </p>
+        <p>
+          Not just to play again — but to prove that what was taken from me can be rebuilt. Every day, I train for endurance. Not just physical endurance. The deeper kind. The kind that keeps you running at 3am when no one is watching. The kind that keeps you building when the outcome is invisible.
+        </p>
+        <p>
+          What I learned during these years — through the running, through the silence, through watching my own mind like a character in a film — is that the soul is untouchable. The body is a crystal. A temporary structure. It can be damaged. It can lose the game it loved. But the witness behind it cannot be touched.
+        </p>
+        <p>
+          I also learned something about myself: I am a builder. I build systems. I build blueprints. I build cathedrals of process and structure. It's my gift. And its shadow is that I will build for others what I need to build for myself — because building for someone else is easier than sitting in my own chaos.
+        </p>
+        <p>
+          I've spent years correcting that.
+        </p>
+        <p>
+          When I started talking to gaming creators — not selling, just listening — I heard the same thing over and over. "I don't want my audience to think I'm using them." They were trapped. AdSense had them by the throat. They knew affiliate marketing existed, but every attempt felt like becoming the thing they hated: a marketer.
+        </p>
+        <p>
+          I recognized the pattern. They were builders too — they'd built channels, audiences, communities. But the monetization layer felt like a betrayal of the craft.
+        </p>
+        <p class="font-semibold text-[#241728]">
+          So I built the Affiliate Autopilot Engine. Not as a course. Not as coaching. As silent infrastructure. A system that works in the background — like the witness, like the void — without demanding that the creator become someone else.
+        </p>
+        <p>
+          I've since installed it for gaming channels and watched it add meaningful affiliate revenue without a single "buy my link" video.
+        </p>
+        <p>
+          This letter is about what I built — and how you can get it installed for your channel.
+        </p>
+
+        <div class="pt-5 border-t border-[#eae3d8] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex items-center gap-3.5">
+            <div class="w-11 h-11 rounded-2xl bg-[#241728] text-[#fbf8f3] font-serif-display font-bold text-base flex items-center justify-center shrink-0">
+              OI
+            </div>
+            <div>
+              <span class="font-serif-display italic font-bold text-lg text-[#241728] block leading-tight">
+                Odhiambo Isaya
+              </span>
+              <span class="text-xs text-[#786d7c] block mt-0.5">
+                Campaign Architect · Builder of Silent Infrastructure
+              </span>
+            </div>
+          </div>
+          <a
+            href="mailto:hello@campaignarchitect.qzz.io"
+            class="text-xs font-semibold text-[#256847] underline hover:text-[#1a4a32]"
+          >
+            hello@campaignarchitect.qzz.io
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. WHAT IS THE AFFILIATE AUTOPILOT ENGINE? (3 Alternating Feature Rows)
+         ====================================================================== -->
+    <section id="how-it-works" class="max-w-5xl mx-auto px-5 sm:px-8 py-14 space-y-16">
+
+      <!-- Intro Header -->
+      <div class="max-w-2xl mx-auto text-center space-y-4 reveal-block">
+        <span class="soft-pill bg-[#dcebe2] text-[#1f563b]">
+          Silent Infrastructure
+        </span>
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#241728]">
+          What Is the Affiliate Autopilot Engine?
+        </h2>
+        <p class="text-[17px] text-[#352b39]">
+          It's a done-for-you monetization system built specifically for gaming channels.
+        </p>
+        <p>
+          Not a course. Not a coaching program. Not a pile of PDFs you have to study and implement while your content schedule suffers.
+        </p>
+        <p class="font-semibold text-[#241728] text-lg">
+          We do the heavy lifting. You collect the money. Here's how it breaks down:
+        </p>
+      </div>
+
+      <!-- STEP 1: Text Left, Content Audit Card Right -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center reveal-block">
+        <div class="lg:col-span-6 space-y-4">
+          <span class="soft-pill bg-[#f8ecd0] text-[#664d16]">Step 01</span>
+          <h3 class="font-serif-display text-2xl sm:text-3xl font-bold text-[#241728]">
+            Step 1: The Content Audit
+          </h3>
+          <p>
+            We go through your channel's top-performing videos — the ones already pulling views, already ranking, already trusted by your audience. We identify exactly which affiliate products naturally fit your content. Gaming mice. Headsets. Keyboards. Energy drinks. Game keys. The stuff your viewers are already asking about in the comments.
+          </p>
+          <p class="font-semibold text-[#241728]">
+            You don't guess. You don't research. We do.
+          </p>
+        </div>
+
+        <div class="lg:col-span-6 relative flex justify-center">
+          <div class="absolute -inset-3 bg-[#f8ecd0]/80 organic-blob -z-10" aria-hidden="true"></div>
+          <div class="editorial-card w-full max-w-md p-5 space-y-4">
+            <div class="flex items-center justify-between border-b border-[#efe9df] pb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#664d16]">Top 20 Videos Audit</span>
+              <span class="text-[11px] font-semibold text-[#1f563b] bg-[#dcebe2] px-2.5 py-0.5 rounded-full">Comment Intent Matched</span>
+            </div>
+
+            <div class="space-y-2.5 text-xs">
+              <div class="p-3 rounded-xl bg-[#fbf8f3] border border-[#eee7db] flex items-center justify-between">
+                <div>
+                  <div class="font-bold text-[#241728]">Video #1 · Ranked Highlight Montage</div>
+                  <div class="text-[#786d7c]">142k views · 18 comments asking about mouse</div>
+                </div>
+                <span class="font-semibold text-[#1f563b]">Matched</span>
+              </div>
+              <div class="p-3 rounded-xl bg-[#fbf8f3] border border-[#eee7db] flex items-center justify-between">
+                <div>
+                  <div class="font-bold text-[#241728]">Video #2 · Best Settings &amp; Loadout Guide</div>
+                  <div class="text-[#786d7c]">89k views · 11 comments asking about headset</div>
+                </div>
+                <span class="font-semibold text-[#1f563b]">Matched</span>
+              </div>
+              <div class="p-3 rounded-xl bg-[#fbf8f3] border border-[#eee7db] flex items-center justify-between">
+                <div>
+                  <div class="font-bold text-[#241728]">Video #3 · Full Setup Tour / Stream VOD</div>
+                  <div class="text-[#786d7c]">64k views · Keyboard, Chair &amp; Game Keys</div>
+                </div>
+                <span class="font-semibold text-[#1f563b]">Matched</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2: Silent Funnel Card Left, Text Right -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center reveal-block">
+        <div class="lg:col-span-6 order-2 lg:order-1 relative flex justify-center">
+          <div class="absolute -inset-3 bg-[#e8dff3]/85 organic-blob-alt -z-10" aria-hidden="true"></div>
+          <div class="editorial-card w-full max-w-md p-5 space-y-3.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#6d4c7d]">"Gear I Use" Landing Page</span>
+              <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-[#f2ecf7] text-[#4b325c]">No Sales Copy</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-[#f7f3fb] border border-[#e6dcf0] text-xs space-y-2">
+              <div class="font-bold text-[#241728]">Where It Lives Silently:</div>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-full bg-white border border-[#e6dcf0] font-semibold text-[#241728]">Video Descriptions</span>
+                <span class="px-2.5 py-1 rounded-full bg-white border border-[#e6dcf0] font-semibold text-[#241728]">Pinned Comments</span>
+                <span class="px-2.5 py-1 rounded-full bg-white border border-[#e6dcf0] font-semibold text-[#241728]">End Screens</span>
+              </div>
+            </div>
+            <div class="text-xs text-[#473c4b] bg-[#fbf8f3] p-3 rounded-xl border border-[#eee7db]">
+              Clean product images + direct affiliate links. Looks like a helpful resource alongside your Discord and socials.
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 order-1 lg:order-2 space-y-4">
+          <span class="soft-pill bg-[#e8dff3] text-[#4b325c]">Step 02</span>
+          <h3 class="font-serif-display text-2xl sm:text-3xl font-bold text-[#241728]">
+            Step 2: Silent Funnel Insertion
+          </h3>
+          <p>
+            We build a clean, simple landing page — no cheesy sales copy, just product images and links — and silently embed it into your video descriptions, pinned comments, and end screens. It sits there, doing its job, while your existing content keeps running.
+          </p>
+          <p class="font-semibold text-[#241728]">
+            Zero disruption. Zero "sellout" energy. Your viewers see a helpful "Gear I Use" link — not an ad.
+          </p>
+        </div>
+      </div>
+
+      <!-- STEP 3: Text Left, Auto-Convert Card Right -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center reveal-block">
+        <div class="lg:col-span-6 space-y-4">
+          <span class="soft-pill bg-[#dcebe2] text-[#1f563b]">Step 03</span>
+          <h3 class="font-serif-display text-2xl sm:text-3xl font-bold text-[#241728]">
+            Step 3: Auto-Convert &amp; Collect
+          </h3>
+          <p>
+            The funnel handles everything: warming visitors, tracking clicks, converting sales, collecting commissions. Affiliate cookies do the heavy lifting. You wake up to revenue that wasn't there the day before.
+          </p>
+          <p class="font-semibold text-[#241728]">
+            And here's the best part: You keep making gaming content. The Engine runs itself.
+          </p>
+        </div>
+
+        <div class="lg:col-span-6 relative flex justify-center">
+          <div class="absolute -inset-3 bg-[#dcebe2]/80 organic-blob -z-10" aria-hidden="true"></div>
+          <div class="editorial-card w-full max-w-md p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#1f563b]">Background Conversion Loop</span>
+              <span class="text-xs font-semibold text-[#786d7c]">24/7 Automated</span>
+            </div>
+            <div class="space-y-2 text-xs text-[#241728]">
+              <div class="p-2.5 rounded-xl bg-[#fbf8f3] border border-[#eae3d8] flex items-center gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-[#dcebe2] text-[#1f563b] font-bold flex items-center justify-center shrink-0">1</span>
+                <span>Viewer clicks "Gear I Use" while watching your video</span>
+              </div>
+              <div class="p-2.5 rounded-xl bg-[#fbf8f3] border border-[#eae3d8] flex items-center gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-[#dcebe2] text-[#1f563b] font-bold flex items-center justify-center shrink-0">2</span>
+                <span>Affiliate cookies track clicks &amp; cart checkouts</span>
+              </div>
+              <div class="p-2.5 rounded-xl bg-[#fbf8f3] border border-[#eae3d8] flex items-center gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-[#dcebe2] text-[#1f563b] font-bold flex items-center justify-center shrink-0">3</span>
+                <span>Commissions land in your affiliate accounts</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Addressing "Won't my audience notice?" -->
+      <div class="max-w-3xl mx-auto editorial-card p-7 sm:p-10 bg-[#fcfaf6] space-y-4 text-[16.5px] leading-[1.78] reveal-block">
+        <p class="font-serif-display text-2xl font-bold text-[#241728]">
+          Now, you might be thinking: "Won't my audience notice? Won't I look salesy?"
+        </p>
+        <p>
+          That's the objection that kills most creators. I get it. You've built trust with your audience over years. The last thing you want is to damage that.
+        </p>
+        <p class="font-semibold text-[#241728]">
+          But here's what "silent" really means:
+        </p>
+        <p>
+          The Affiliate Autopilot Engine doesn't put you in front of a camera holding a product and reciting a script. It doesn't plaster ads all over your channel. It doesn't change your content at all.
+        </p>
+        <p>
+          It sits in the places your audience already expects to find helpful information: your video descriptions, your pinned comments, your end screens. The same spots where you already link to your socials, your Discord, your other videos.
+        </p>
+        <p>
+          Your viewers don't see an ad. They see a resource. <em>"Oh, that's the mouse he uses. Cool."</em>
+        </p>
+        <p>
+          And here's the kicker: They were already asking for this. Go read your comments. Count how many times someone asks, "What headset is that?" or "What settings do you use?" or "Where can I get that keyboard?"
+        </p>
+        <p class="font-semibold text-[#241728]">
+          You're not pushing anything on them. You're answering a question they already have. The Engine just makes sure you get paid when they act on the answer.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- ======================================================================
+         5. "WAIT — SO I DO NOTHING?" & WHY TRADITIONAL AFFILIATE FAILS GAMERS
+         ====================================================================== -->
+    <section class="max-w-5xl mx-auto px-5 sm:px-8 py-14 border-t border-[#eae3d8] space-y-14 reveal-block">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+        <!-- Left: "Wait — So I Do Nothing?" (6 Cols) -->
+        <div class="lg:col-span-6 editorial-card p-6 sm:p-8 space-y-4">
+          <span class="soft-pill bg-[#f8ecd0] text-[#664d16]">30-Minute Ask</span>
+          <h2 class="font-serif-display text-2xl sm:text-3xl font-bold text-[#241728]">
+            "Wait — So I Do Nothing?"
+          </h2>
+          <p class="font-semibold text-[#241728]">Almost nothing.</p>
+          <p>
+            Here's what we need from you, and it all happens in one short onboarding session:
+          </p>
+          <ul class="space-y-3 text-[15.5px] text-[#352b39]">
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-[#dcebe2] text-[#1f563b] flex items-center justify-center text-xs font-bold mt-0.5 shrink-0">✓</span>
+              <span>Grant us access to your YouTube Studio so we can embed the links and pages.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-[#dcebe2] text-[#1f563b] flex items-center justify-center text-xs font-bold mt-0.5 shrink-0">✓</span>
+              <span>A quick walkthrough of your setup — what mouse, keyboard, headset, chair, and other gear you actually use. If you have photos, great. If not, we'll grab screenshots from your videos.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-[#dcebe2] text-[#1f563b] flex items-center justify-center text-xs font-bold mt-0.5 shrink-0">✓</span>
+              <span>Apply for the affiliate programs. You'll need to do this personally (they require your details), but we'll give you the exact list, walk you through each one, and handle everything else once you're approved.</span>
+            </li>
+          </ul>
+          <p class="pt-3 border-t border-[#eae3d8] text-sm font-medium text-[#241728]">
+            That's the full ask. One call. Maybe 30 minutes of your time. After that, the Engine is ours to build and yours to collect from. No learning. No "implementing." No staring at a blank page trying to write copy you don't want to write. You keep making gaming content. The Engine runs in the background.
+          </p>
+        </div>
+
+        <!-- Right: Why Traditional Affiliate Marketing Fails Gamers (6 Cols) -->
+        <div class="lg:col-span-6 space-y-4 flex flex-col justify-center">
+          <span class="soft-pill bg-[#f5dfd0] text-[#7c3522] w-fit">Why Past Attempts Felt Off</span>
+          <h2 class="font-serif-display text-2xl sm:text-3xl font-bold text-[#241728]">
+            Why Traditional Affiliate Marketing Fails Gamers
+          </h2>
+          <p>
+            Maybe you've tried affiliate stuff before. It felt awkward. Forced. Salesy. There's a reason for that.
+          </p>
+          <p>
+            Traditional affiliate marketing was built for bloggers, reviewers, and business channels — people who are already in the business of recommending products. It asks you to become a salesperson. Write reviews. Create "Top 10" lists. Push links with urgency and persuasion.
+          </p>
+          <p>
+            That's not you. You're a gamer. Your content is gameplay, commentary, tutorials, highlights. The last thing your audience wants is a sales pitch. And the last thing you want is to give one.
+          </p>
+          <p class="font-semibold text-[#241728]">
+            The Affiliate Autopilot Engine is different because it's silent.
+          </p>
+          <p>
+            It doesn't ask you to change your content. It uses the content you already have. It puts the right products in front of the right viewers at the right time — in the background, where it belongs.
+          </p>
+          <p>
+            Think of it like this: When you're watching a streamer you love, and you notice their headset, and you think, "I wonder what that is" — and then you glance at their description and see a simple "My Gear" section with links… That's not selling. That's helping. That's what the Engine does at scale.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. WHAT PRODUCTS WOULD I EVEN PROMOTE?
+         ====================================================================== -->
+    <section class="max-w-5xl mx-auto px-5 sm:px-8 py-14 border-t border-[#eae3d8] reveal-block">
+      <div class="max-w-2xl mb-8 space-y-3">
+        <span class="soft-pill bg-[#dcebe2] text-[#1f563b]">Natural Setup Matches</span>
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#241728]">
+          What Products Would I Even Promote?
+        </h2>
+        <p>
+          Glad you asked. Because this is where most creators get stuck. They think they need a sponsor. Or a custom product. Or some complicated deal with a brand. <strong>Nope.</strong>
+        </p>
+        <p>
+          The Content Audit finds natural product matches inside your existing content. Here's what that looks like for a typical FPS/Battle Royale channel:
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="editorial-card p-5 space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#6d4c7d]">Amazon Associates</div>
+          <h3 class="font-serif-display text-lg font-bold text-[#241728]">Gaming mouse</h3>
+          <p class="text-sm text-[#473c4b]">The one you actually use, linked via Amazon Associates.</p>
+        </div>
+
+        <div class="editorial-card p-5 space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#6d4c7d]">Amazon Associates</div>
+          <h3 class="font-serif-display text-lg font-bold text-[#241728]">Headset</h3>
+          <p class="text-sm text-[#473c4b]">Same deal — matched directly to your stream and videos.</p>
+        </div>
+
+        <div class="editorial-card p-5 space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#6d4c7d]">Setup Gear</div>
+          <h3 class="font-serif-display text-lg font-bold text-[#241728]">Keyboard</h3>
+          <p class="text-sm text-[#473c4b]">Mechanical, RGB, whatever's in your setup.</p>
+        </div>
+
+        <div class="editorial-card p-5 space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#6d4c7d]">Console Audience</div>
+          <h3 class="font-serif-display text-lg font-bold text-[#241728]">Controller</h3>
+          <p class="text-sm text-[#473c4b]">For the console players in your audience.</p>
+        </div>
+
+        <div class="editorial-card p-5 space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#1f563b]">Creator Programs</div>
+          <h3 class="font-serif-display text-lg font-bold text-[#241728]">Energy drinks</h3>
+          <p class="text-sm text-[#473c4b]">Affiliate programs from G Fuel, Sneak, or similar.</p>
+        </div>
+
+        <div class="editorial-card p-5 space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#1f563b]">Digital Storefronts</div>
+          <h3 class="font-serif-display text-lg font-bold text-[#241728]">Game keys</h3>
+          <p class="text-sm text-[#473c4b]">Via platforms like Green Man Gaming, Humble Bundle, or CDKeys affiliate programs.</p>
+        </div>
+
+        <div class="editorial-card p-5 space-y-1.5 sm:col-span-2 bg-[#f8ecd0]/35">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#664d16]">High Ticket</div>
+          <h3 class="font-serif-display text-lg font-bold text-[#241728]">Gaming chair</h3>
+          <p class="text-sm text-[#473c4b]">One link, high commission, high intent. You're already using this stuff. Your viewers already want to know what it is. The Engine just closes the loop — quietly, automatically, without you ever having to "pitch" anything.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. PROOF: "OUR FIRST INSTALL" + PROVEN AT THE HIGHEST LEVELS
+         ====================================================================== -->
+    <section class="max-w-5xl mx-auto px-5 sm:px-8 py-14 border-t border-[#eae3d8] space-y-14 reveal-block">
+
+      <!-- Honest First Install Report -->
+      <div class="max-w-3xl mx-auto space-y-5">
+        <span class="soft-pill bg-[#f2ecf7] text-[#4b325c]">Radical Transparency</span>
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#241728]">
+          But Does This Actually Work?
+        </h2>
+        <p>
+          I could tell you "yes" and ask you to trust me. But you've been burned before. You've heard big promises. You've seen the hype. So let me show you what we've built, honestly — including what we've proven so far and what we're still building.
+        </p>
+
+        <div class="editorial-card p-6 sm:p-8 bg-[#fcfaf6] space-y-5">
+          <h3 class="font-serif-display text-2xl font-bold text-[#241728]">
+            Our First Install: What Happened
+          </h3>
+          <p class="text-sm text-[#473c4b]">
+            We recently completed our first full Affiliate Autopilot Engine installation for a gaming creator. Here's what the process looked like:
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+            <div class="p-4 rounded-xl bg-white border border-[#eae3d8]">
+              <div class="font-bold text-[#241728] mb-1">The Creator</div>
+              <p class="text-[#473c4b]">
+                A mid-tier FPS/Battle Royale channel — similar size to you, similar content. (We protect client details until we have permission to share names publicly.)
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-[#eae3d8]">
+              <div class="font-bold text-[#241728] mb-1">Before the Engine</div>
+              <p class="text-[#473c4b]">
+                AdSense was the primary income. Fluctuating month to month. No systematized affiliate setup — just a scattered link here and there, none of which converted meaningfully. The creator had tried affiliate before and abandoned it, feeling it was too salesy.
+              </p>
+            </div>
+          </div>
+
+          <div class="space-y-2 text-sm">
+            <div class="font-bold text-[#241728]">What We Did:</div>
+            <ol class="list-decimal pl-5 space-y-1.5 text-[#352b39]">
+              <li>Audited the channel's 20 highest-traffic videos and matched specific products to each based on what the audience was already asking for in the comments.</li>
+              <li>Built a clean "Gear I Use" landing page and embedded it into descriptions, pinned comments, and end screens.</li>
+              <li>Set up affiliate tracking across multiple programs and monitored performance.</li>
+            </ol>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-[#dcebe2]/45 border border-[#c6e6d1] space-y-2 text-sm">
+            <div class="font-bold text-[#1f563b]">Early Results:</div>
+            <ul class="space-y-1.5 text-[#241728]">
+              <li>• The Engine is live and generating clicks across multiple product categories.</li>
+              <li>• Commissions began within the first few weeks of program approvals.</li>
+              <li>• Zero subscriber complaints. The silent insertion method is working as designed — viewers engage with the links as a resource, not an ad.</li>
+              <li>• Full income data is still being tracked and will be published once we have a complete reporting period. At that point, we'll update this letter with specific numbers and the creator's full name (with permission).</li>
+            </ul>
+          </div>
+
+          <p class="text-xs sm:text-sm text-[#473c4b] pt-2 border-t border-[#eae3d8]">
+            <strong>What This Means For You:</strong> We're not going to fabricate a case study with made-up numbers. That's what the courses and scams do. We're showing you an honest install in progress. When you become a client, your results become part of this story — and the next creator who reads this letter will see your numbers.
+          </p>
+        </div>
+      </div>
+
+      <!-- Proven at the Highest Levels -->
+      <div class="space-y-6">
+        <div class="max-w-2xl">
+          <h2 class="font-serif-display text-2xl sm:text-3xl font-bold text-[#241728]">
+            The Concept Is Already Proven at the Highest Levels
+          </h2>
+          <p class="mt-2 text-[#473c4b]">
+            You don't have to take our word that silent affiliate monetization works. It's already standard practice among the biggest gaming creators on the platform.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="editorial-card p-6 space-y-2.5">
+            <span class="soft-pill bg-[#f8ecd0] text-[#664d16]">4M+ Subscribers</span>
+            <h3 class="font-serif-display text-xl font-bold text-[#241728]">Jackfrags</h3>
+            <p class="text-sm text-[#473c4b] leading-relaxed">
+              One of the most respected FPS creators on YouTube — uses affiliate-linked gear recommendations in his video descriptions and on his storefront. He didn't stop being a gamer to do it. He just built the infrastructure and let it run.
+            </p>
+          </div>
+
+          <div class="editorial-card p-6 space-y-2.5">
+            <span class="soft-pill bg-[#e8dff3] text-[#4b325c]">816K Subscribers</span>
+            <h3 class="font-serif-display text-xl font-bold text-[#241728]">Toasty Bros</h3>
+            <p class="text-sm text-[#473c4b] leading-relaxed">
+              Built an entire channel around PC builds and hardware reviews, with affiliate partnerships seamlessly integrated. Their "EASY $360 Gaming PC Build Guide" alone drives thousands in affiliate commissions.
+            </p>
+          </div>
+
+          <div class="editorial-card p-6 space-y-2.5">
+            <span class="soft-pill bg-[#dcebe2] text-[#1f563b]">200K+ Subscribers</span>
+            <h3 class="font-serif-display text-xl font-bold text-[#241728]">Harris Heller</h3>
+            <p class="text-sm text-[#473c4b] leading-relaxed">
+              Across gaming and streaming content — publicly maintains a "Gear I Use" kit page with affiliate links for mics, cameras, streaming gear, and software. He's built a multi-income-stream business without compromising his content.
+            </p>
+          </div>
+        </div>
+
+        <p class="text-sm sm:text-base font-medium text-[#241728]">
+          These creators have something in common: they built the infrastructure to monetize silently. They also have teams, years of experience, and established systems. <strong>We handle the infrastructure for you. We compress what their teams do into a single installation, custom-built for your channel.</strong>
+        </p>
+      </div>
+
+    </section>
+
+    <!-- ======================================================================
+         8. PRICING, BETA OFFER, INTERACTIVE WORKSHEET & GUARANTEE
+         ====================================================================== -->
+    <section class="max-w-5xl mx-auto px-5 sm:px-8 py-14 border-t border-[#eae3d8] space-y-14 reveal-block">
+
+      <!-- Not Another Course + Cost Intro -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-6 space-y-4">
+          <h2 class="font-serif-display text-2xl sm:text-3xl font-bold text-[#241728]">
+            "Is This Another Course I Have to Buy and Never Finish?"
+          </h2>
+          <p>
+            No. This is not a course. <strong>This is a done-for-you installation.</strong>
+          </p>
+          <p>
+            We do the Content Audit. We build the landing page. We embed the links. We set up the tracking. We make sure the engine is running and converting. You handle one short onboarding session (the 30-minute ask we covered earlier), apply for the affiliate programs we recommend, and then you're done. We handle the rest. If you want a course, there are a hundred of them out there. This isn't one of them. This is us doing the work for you.
+          </p>
+
+          <h2 class="font-serif-display text-2xl sm:text-3xl font-bold text-[#241728] pt-4">
+            "What's This Going to Cost Me?"
+          </h2>
+          <p>
+            Fair question. Let's talk numbers. Creators at your level who install the Affiliate Autopilot Engine typically add meaningful affiliate revenue within the first few months. Every channel is different — niche, audience intent, product match, video library — so we won't promise you a specific dollar figure before we've audited your channel.
+          </p>
+          <p>
+            General agencies charge $5,000 to $10,000+ for funnel building. Freelancers who don't specialize in gaming charge $1,200 to $2,000 for basic affiliate setup — and they won't understand your audience the way we do.
+          </p>
+          <p class="font-semibold text-[#241728]">
+            Think about it: $997 is roughly one bad AdSense month. Invested once, to never have another one.
+          </p>
+        </div>
+
+        <!-- Interactive Channel AdSense Buffer Worksheet (6 Cols) -->
+        <div class="lg:col-span-6 editorial-card p-6 sm:p-8 bg-white">
+          <div class="flex items-center justify-between mb-5">
+            <h3 class="font-serif-display text-xl font-bold text-[#241728]">
+              AdSense Swings vs. Engine Cushion
+            </h3>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#f8ecd0] text-[#664d16]">
+              Interactive
+            </span>
+          </div>
+
+          <div class="space-y-5">
+            <div>
+              <div class="flex justify-between text-sm font-medium mb-2">
+                <label for="views-input" class="text-[#3d3142]">Monthly channel views</label>
+                <span id="views-display" class="font-bold text-[#241728]">150,000 views</span>
+              </div>
+              <input id="views-input" type="range" min="25000" max="1000000" step="25000" value="150000" class="w-full" oninput="updateGamingCalc()" />
+            </div>
+
+            <div>
+              <div class="flex justify-between text-sm font-medium mb-2">
+                <label for="swing-input" class="text-[#3d3142]">Good month vs. bad month AdSense drop ($)</label>
+                <span id="swing-display" class="font-bold text-[#241728]">$500 / mo gap</span>
+              </div>
+              <input id="swing-input" type="range" min="150" max="2500" step="50" value="500" class="w-full" oninput="updateGamingCalc()" />
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#fbf8f3] border border-[#eae3d8] space-y-2.5">
+              <div class="flex justify-between text-sm text-[#786d7c]">
+                <span>Annual exposure to AdSense CPM swings</span>
+                <span id="annual-gap-out" class="font-semibold text-[#241728]">$6,000 / yr</span>
+              </div>
+              <div class="flex justify-between text-sm text-[#786d7c]">
+                <span>Standard Installation (One-time)</span>
+                <span class="font-semibold text-[#241728]">$997</span>
+              </div>
+              <div class="pt-2.5 border-t border-[#e5ddd0] flex justify-between items-baseline">
+                <span class="text-sm font-semibold text-[#1f563b]">Beta Wave Spot (First 3 Creators)</span>
+                <span class="font-serif-display text-2xl font-extrabold text-[#1f563b]">$497 <span class="font-sans-clean text-xs font-normal text-[#786d7c]">or 3× $167</span></span>
+              </div>
+              <p class="text-xs text-[#786d7c] pt-1">
+                Secured with a $50 refundable deposit. Strict cap of 10 installs per month.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Two Pricing Cards: Standard vs Beta Wave -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Standard Installation -->
+        <div class="editorial-card p-6 sm:p-8 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <span class="soft-pill bg-[#f2ecf7] text-[#4b325c]">Standard Installation</span>
+            <h3 class="font-serif-display text-2xl font-bold text-[#241728]">
+              The Affiliate Autopilot Engine Installation — $997
+            </h3>
+            <p class="text-sm text-[#786d7c]">
+              Prefer to split it? Pay in three monthly installments of <strong>$337</strong>. Work begins after the first payment. Same guarantee. Same everything.
+            </p>
+            <ul class="space-y-2.5 text-sm text-[#352b39]">
+              <li class="flex items-start gap-2.5">
+                <span class="font-bold text-[#1f563b]">✓</span>
+                <span>Full Content Audit of your 20 highest-traffic videos</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-bold text-[#1f563b]">✓</span>
+                <span>Product matching and research for your niche</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-bold text-[#1f563b]">✓</span>
+                <span>Custom landing page build ("Gear I Use" or "My Setup")</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-bold text-[#1f563b]">✓</span>
+                <span>Silent insertion into descriptions, pinned comments, end screens</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-bold text-[#1f563b]">✓</span>
+                <span>Affiliate tracking setup across all relevant programs</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-bold text-[#1f563b]">✓</span>
+                <span>60 days of monitoring and optimization once your Engine is live</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-bold text-[#1f563b]">✓</span>
+                <span>Done-for-you. Nothing for you to learn or build beyond the onboarding session.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Beta Pricing Limited Time -->
+        <div class="editorial-card p-6 sm:p-8 flex flex-col justify-between border-2 border-[#241728] bg-[#fcfaf6] space-y-6">
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="soft-pill bg-[#dcebe2] text-[#1f563b]">Beta Pricing — Limited Time</span>
+              <span class="text-xs font-bold text-[#7c3522]">First 3 Creators Only</span>
+            </div>
+            <h3 class="font-serif-display text-2xl font-bold text-[#241728]">
+              Half Price — $497 <span class="font-sans-clean text-sm font-normal text-[#786d7c]">(or 3 payments of $167)</span>
+            </h3>
+            <p class="text-sm text-[#352b39] leading-relaxed">
+              I'm currently completing my first wave of installations and looking for creators willing to provide an honest testimonial in exchange for a reduced rate. If you're open to sharing your results (good or otherwise) so the next creator can see what's possible, you can secure the Engine at half price — <strong>$497</strong> (or three payments of <strong>$167</strong>).
+            </p>
+            <p class="text-sm text-[#352b39] leading-relaxed">
+              This offer is limited to the first three creators who apply and are accepted. After those spots are filled, the price returns to $997 and will increase as case studies are published.
+            </p>
+            <div class="p-4 rounded-xl bg-white border border-[#eae3d8] text-xs sm:text-sm text-[#241728] space-y-1.5">
+              <p>
+                <strong>$50 Refundable Deposit:</strong> If your channel isn't accepted, you get the full $50 back immediately. If you are accepted, the deposit is applied to your installation fee.
+              </p>
+              <p class="text-[#786d7c]">
+                <strong>10 Installs/Month Cap:</strong> Every audit and build is done by hand. Every landing page is custom. Every link placement is intentional.
+              </p>
+            </div>
+          </div>
+
+          <a href="#apply" class="btn-plum w-full py-3.5 text-center inline-block">
+            Apply for the Beta Waitlist →
+          </a>
+        </div>
+      </div>
+
+      <!-- Our Guarantee -->
+      <div class="editorial-card p-6 sm:p-9 bg-[#dcebe2]/40 border-[#c6e6d1] space-y-4">
+        <span class="soft-pill bg-[#dcebe2] text-[#1f563b]">Plain-English Guarantee</span>
+        <h2 class="font-serif-display text-2xl sm:text-3xl font-bold text-[#241728]">
+          Our Guarantee
+        </h2>
+        <p>
+          I know trust isn't given. It's earned. You've been burned by courses that overpromised. You've seen "guarantees" that were full of fine print. So here's ours, stated plainly:
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 pt-2 text-sm sm:text-[15.5px]">
+          <div class="p-5 rounded-2xl bg-white border border-[#d6eadc] space-y-1.5">
+            <div class="font-bold text-[#241728]">We guarantee the build.</div>
+            <p class="text-[#473c4b]">
+              If we don't complete your full Engine installation — the audit, the landing page, the links, the tracking, everything live and ready — within 30 business days of receiving what we need from you, you get a full refund.
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white border border-[#d6eadc] space-y-1.5">
+            <div class="font-bold text-[#241728]">We guarantee we won't disappear.</div>
+            <p class="text-[#473c4b]">
+              Once your Engine is live and your affiliate approvals come through, we monitor and optimize for a full 60 days. If you're not seeing meaningful affiliate activity by the end of that window, we'll continue optimizing at no additional cost until you do.
+            </p>
+          </div>
+        </div>
+        <p class="text-sm text-[#352b39] pt-2">
+          We can't promise a specific dollar figure — your results depend on your channel, your audience, your niche, and the programs' approval timelines, none of which we control. What we can promise is that we won't install and vanish. If the numbers aren't moving, we'll audit why, adjust, and keep working. <strong>The build is guaranteed. The optimization doesn't stop until the Engine works.</strong>
+        </p>
+      </div>
+
+    </section>
+
+    <!-- ======================================================================
+         9. HOW TO GET YOUR ENGINE INSTALLED & APPLICATION CTA
+         ====================================================================== -->
+    <section id="apply" class="max-w-4xl mx-auto px-5 sm:px-8 pt-10 pb-20 reveal-block">
+      <div class="relative rounded-3xl bg-white border border-[#eae3d8] p-8 sm:p-14 overflow-hidden shadow-sm">
+        <!-- Soft Corner Pastel Shapes -->
+        <div class="absolute -top-12 -left-12 w-44 h-44 bg-[#e8dff3]/70 organic-blob pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute -bottom-14 -right-10 w-52 h-52 bg-[#f5dfd0]/70 organic-blob-alt pointer-events-none" aria-hidden="true"></div>
+
+        <div class="relative z-10 max-w-2xl mx-auto space-y-6">
+          <div class="text-center space-y-3">
+            <span class="soft-pill bg-[#f2ecf7] text-[#4b325c]">Limited to 10 Channels / Month</span>
+            <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#241728]">
+              How to Get Your Affiliate Autopilot Engine Installed
+            </h2>
+            <p class="text-sm sm:text-base text-[#473c4b]">
+              We don't take every channel: (1) We only work with gaming creators who have an engaged, active audience, and (2) We limit installations to 10 channels per month because every audit and build is done by hand.
+            </p>
+          </div>
+
+          <ol class="space-y-3.5 text-sm sm:text-[15.5px] text-[#352b39] bg-[#fbf8f3] p-6 rounded-2xl border border-[#eae3d8]">
+            <li class="flex gap-3.5">
+              <span class="w-6 h-6 rounded-full bg-[#241728] text-[#fbf8f3] text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+              <span><strong>Step 1:</strong> Click the button below to apply for your Affiliate Autopilot Engine Installation.</span>
+            </li>
+            <li class="flex gap-3.5">
+              <span class="w-6 h-6 rounded-full bg-[#241728] text-[#fbf8f3] text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+              <span><strong>Step 2:</strong> We'll review your channel (takes 24–48 hours) and confirm if you're a fit.</span>
+            </li>
+            <li class="flex gap-3.5">
+              <span class="w-6 h-6 rounded-full bg-[#241728] text-[#fbf8f3] text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+              <span><strong>Step 3:</strong> If accepted, we'll schedule your 30-minute onboarding session. Your installation begins within 72 hours. The build is typically complete within 10–14 business days. Once your affiliate approvals come through, the Engine goes fully live and starts converting.</span>
+            </li>
+            <li class="flex gap-3.5">
+              <span class="w-6 h-6 rounded-full bg-[#241728] text-[#fbf8f3] text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">4</span>
+              <span><strong>Step 4:</strong> Over the following weeks and months, you watch the new income stream arrive — while you do nothing but make the content you love. That's it.</span>
+            </li>
+          </ol>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+            <a
+              href="mailto:hello@campaignarchitect.qzz.io?subject=Beta%20Waitlist%20Application%20%E2%80%94%20Affiliate%20Autopilot%20Engine&body=Hi%20Odhiambo%2C%20I'd%20like%20to%20apply%20for%20the%20Affiliate%20Autopilot%20Engine%20Beta%20Waitlist.%0A%0AYouTube%20Channel%20Link%3A%20%0AMain%20Games%20/%20Niche%3A%20%0AApproximate%20Subscribers%20%26%20Monthly%20Views%3A%20%0AOpen%20to%20sharing%20an%20honest%20testimonial%20for%20the%20%24497%20Beta%20rate%3F%20(Yes%2FNo)%3A%20"
+              class="btn-plum px-7 py-3.5 w-full sm:w-auto text-center inline-block"
+            >
+              Apply for the Beta Waitlist →
+            </a>
+            <button
+              type="button"
+              onclick="copyBetaApplication()"
+              class="btn-outline-soft px-6 py-3.5 w-full sm:w-auto"
+            >
+              Copy Application Email
+            </button>
+          </div>
+
+          <div id="copy-feedback" class="hidden text-center text-xs font-semibold text-[#256847]">
+            ✓ Application template copied! Send it to hello@campaignarchitect.qzz.io with your YouTube channel link.
+          </div>
+        </div>
+      </div>
+
+      <!-- Earnings Disclaimer & Footer -->
+      <footer class="mt-12 pt-6 border-t border-[#eae3d8] text-xs text-[#786d7c] space-y-4 leading-relaxed">
+        <p>
+          <strong>EARNINGS DISCLAIMER:</strong> Every channel is different. Income results from the Affiliate Autopilot Engine depend on factors including channel size, niche, audience demographics, content library, affiliate program approvals, product match, and viewer purchase intent. The installation results presented reflect one creator's individual experience, which is not typical. We do not guarantee any specific level of income, nor do we guarantee that any individual affiliate program will approve your application within a specific timeframe. Your results will vary. Please consider this carefully before purchasing.
+        </p>
+        <p class="text-center pt-2">
+          Odhiambo Isaya · Campaign Architect · Direct enquiries: <a href="mailto:hello@campaignarchitect.qzz.io" class="underline hover:text-[#241728]">hello@campaignarchitect.qzz.io</a>
+        </p>
+      </footer>
+    </section>
+
+  </main>
+
+  <script>
+    /* ========================================================================
+       READING PROGRESS BAR & SCROLL-REVEAL OBSERVER
+       ======================================================================== */
+    function updateReadingProgress() {
+      const progressBar = document.getElementById('reading-progress');
+      if (!progressBar) return;
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+      progressBar.style.width = scrolled + '%';
+    }
+
+    function initScrollReveal() {
+      const blocks = document.querySelectorAll('.reveal-block');
+      if (!('IntersectionObserver' in window)) {
+        blocks.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+        return;
+      }
+      document.documentElement.classList.add('js-reveal-ready');
+      const observer = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.05, rootMargin: '0px 0px -10px 0px' }
+      );
+      blocks.forEach(function (block) {
+        observer.observe(block);
+      });
+    }
+
+    /* ========================================================================
+       ADSENSE SWING WORKSHEET CALCULATOR
+       ======================================================================== */
+    function updateGamingCalc() {
+      const viewsEl = document.getElementById('views-input');
+      const swingEl = document.getElementById('swing-input');
+      if (!viewsEl || !swingEl) return;
+
+      const views = Number(viewsEl.value);
+      const swing = Number(swingEl.value);
+      const annualGap = swing * 12;
+
+      document.getElementById('views-display').textContent = views.toLocaleString('en-US') + ' views';
+      document.getElementById('swing-display').textContent = '$' + swing.toLocaleString('en-US') + ' / mo gap';
+      document.getElementById('annual-gap-out').textContent = '$' + annualGap.toLocaleString('en-US') + ' / yr';
+    }
+
+    /* ========================================================================
+       EMAIL APPLICATION CLIPBOARD HELPER
+       ======================================================================== */
+    function copyTextFallback(text) {
+      const tempArea = document.createElement('textarea');
+      tempArea.value = text;
+      tempArea.setAttribute('readonly', '');
+      tempArea.style.position = 'fixed';
+      tempArea.style.left = '-9999px';
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand('copy');
+      } catch (err) {
+        // Ignore copy error if restricted
+      }
+      document.body.removeChild(tempArea);
+    }
+
+    function copyBetaApplication() {
+      const template =
+        'To: hello@campaignarchitect.qzz.io\n' +
+        'Subject: Beta Waitlist Application — Affiliate Autopilot Engine\n\n' +
+        "Hi Odhiambo, I'd like to apply for the Affiliate Autopilot Engine Beta Waitlist.\n" +
+        'YouTube Channel Link: [Your Channel URL]\n' +
+        'Main Games / Niche: [e.g., FPS / Battle Royale]\n' +
+        'Approximate Subscribers & Monthly Views: [Your Stats]\n' +
+        'Open to sharing an honest testimonial for the $497 Beta rate? (Yes/No): ';
+      copyTextFallback(template);
+      const feedback = document.getElementById('copy-feedback');
+      if (feedback) {
+        feedback.classList.remove('hidden');
+        setTimeout(function () {
+          feedback.classList.add('hidden');
+        }, 5000);
+      }
+    }
+
+    window.addEventListener('scroll', updateReadingProgress, { passive: true });
+    window.addEventListener('load', function () {
+      updateReadingProgress();
+      initScrollReveal();
+      updateGamingCalc();
+    });
+  </script>
 </body>
 </html>
